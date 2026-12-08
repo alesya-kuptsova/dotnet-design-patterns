@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Copyright>Copyright © ННГУ 2017; Copyright ©  2017</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../CurveGeometry/CurveGeometry.csproj" />
+  </ItemGroup>
+</Project>

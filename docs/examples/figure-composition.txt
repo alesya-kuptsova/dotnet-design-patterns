@@ -1,0 +1,12 @@
+Picture: 29 angles, 3 direct children.
+Picture: 4 angles, 2 direct children.
+Rectangle: 4 angles, 0 direct children.
+Circle: 0 angles, 0 direct children.
+Picture: 21 angles, 4 direct children.
+Polygon: 10 angles, 0 direct children.
+Polygon: 7 angles, 0 direct children.
+Circle: 0 angles, 0 direct children.
+Rectangle: 4 angles, 0 direct children.
+Picture: 4 angles, 2 direct children.
+Rectangle: 4 angles, 0 direct children.
+Circle: 0 angles, 0 direct children.

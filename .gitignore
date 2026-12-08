@@ -1,0 +1,41 @@
+# .NET build, packaging, coverage, and test outputs
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Tt]est[Rr]esults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+*.binlog
+*.nupkg
+*.snupkg
+/.nuget/packages/
+
+# IDE and machine-specific settings
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Operating system and temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
+*~
+
+# Local settings and generated demo outputs
+.env
+.env.*
+!.env.example
+figure-report.txt
+/figure-demo.txt
+/demo-svg/

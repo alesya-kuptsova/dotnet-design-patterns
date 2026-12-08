@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Copyright>Copyright © ННГУ 2017</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../CurveEditor.Core/CurveEditor.Core.csproj" />
+    <ProjectReference Include="../CurveDrawing.Windows/CurveDrawing.Windows.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="CurveEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CurveEditorForm.Designer.cs">
+      <DependentUpon>CurveEditorForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="CurveEditorForm.resx">
+      <DependentUpon>CurveEditorForm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

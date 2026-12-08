@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Copyright>Copyright ©  2019</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LayeredGraphicsEditor.Rendering/LayeredGraphicsEditor.Rendering.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="LayeredEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LayeredEditorForm.Designer.cs">
+      <DependentUpon>LayeredEditorForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="LayeredEditorForm.resx">
+      <DependentUpon>LayeredEditorForm.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

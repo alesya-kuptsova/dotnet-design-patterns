@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Copyright>Copyright © ННГУ 2017</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../CurveGeometry/CurveGeometry.csproj" />
+  </ItemGroup>
+</Project>

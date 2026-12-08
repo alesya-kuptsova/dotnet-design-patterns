@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Copyright>Copyright © ННГУ 2017; Copyright ©  2019; Copyright ©  2017</Copyright>
+  </PropertyGroup>
+</Project>
