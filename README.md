@@ -1,6 +1,14 @@
-# Design Patterns in C#
+# C# Design Patterns & Software Architecture
 
-Six applications from university laboratory exercises written in 2017–2020, recovered and modernized in 2026. The exercises demonstrate object composition, numerical sequences, subscriptions, curve editing, and undo. The modern code retains their teaching purpose and stays small enough to read alongside the tests.
+![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)
+![C#](https://img.shields.io/badge/Language-C%23-239120)
+![Windows Forms](https://img.shields.io/badge/UI-Windows%20Forms-0078D4)
+![xUnit](https://img.shields.io/badge/Tests-xUnit-8A1538)
+[![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF)](.github/workflows/ci.yml)
+
+**6 applications · 12 projects in the main solution · 24 automated tests**
+
+This C# portfolio project shows how design patterns shape working applications, from composing nested figures to adding undo to a curve editor. The solution separates geometry and command state from WinForms so they can be tested on macOS, Linux, and Windows. It grew out of university laboratory exercises written in 2017–2020 and was recovered and modernized in 2026.
 
 ## Applications
 
@@ -94,7 +102,9 @@ The illustration is a headless export from the geometry library. [Geometry](docs
 
 ## Verification and limits
 
-The Release cross-platform and full solutions built on macOS with .NET SDK 10.0.301 and no compiler warnings or errors. All 24 xUnit cases passed on macOS. The full build compiled the Windows targets using the targeting pack. Running the forms and checking their behavior in the Windows Designer require Windows. Linux and Windows runtime verification and hosted GitHub Actions runs are pending.
+- **Windows 11 x64 (VMware Fusion).** The full solution built successfully. All three WinForms applications launched and received an initial manual check. The scope of Windows validation was the build, application launch, and preliminary UI checks.
+- **macOS.** Both solutions built in Release with .NET SDK 10.0.301 and no compiler warnings or errors. All 24 xUnit tests passed. The full build compiled the Windows targets using the targeting pack.
+- **GitHub Actions.** The workflow is configured for Ubuntu and Windows. Hosted verification is pending.
 
 Curve length is a fixed-resolution polyline approximation. An SVG uses sampled geometry and a single stroke style for the selected canvas, with differences from GDI in markers, line caps, and per-fragment styling. The command exercise provides undo and keeps in-memory scene snapshots.
 
